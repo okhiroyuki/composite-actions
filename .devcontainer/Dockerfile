@@ -1,4 +1,4 @@
-FROM hadolint/hadolint:v2.18.0-alpine@sha256:5c874aeac6e98d5b796a2b77e79252f78cad4fbc4ade7a2a1cb4244f2291e6eb AS dockerfile-lint
+FROM hadolint/hadolint:v2.19.0-alpine@sha256:6b34edd646702f76fa1d1ba443b158ddd34343d4c7dd155af854d07136cf0fef AS dockerfile-lint
 FROM koalaman/shellcheck:v0.12.0@sha256:58f379f5dc85dd049c9795f66706745f7cf9c8638f5149f4a5b87c0d42de4149 AS shellcheck
 
 FROM mcr.microsoft.com/devcontainers/javascript-node:5-26@sha256:294bebcbbc229249a8eb0867cf305e82aee9c307e95d46b02518c3335a663b51
